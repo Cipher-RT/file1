@@ -43,6 +43,7 @@ def SaveMessage(FileName, Message):
         f.close()
         return True
     except OSError:
+        print("Cannot save")
         return False
     pass
 
@@ -51,10 +52,10 @@ def TotalOfFile(FileName):
     # Write your code here
     try:
         f=open(FileName,"r")
-        total=0
-        for l in fL
+        t=0
+        for l in f:
             try:
-                t=t+int(l.stip())
+                t=t+int(l.strip())
             except ValueError:
                 pass
         f.close()
