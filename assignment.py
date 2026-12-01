@@ -12,7 +12,7 @@ def ReadFile(FileName):
         return t
     except FileNotFoundError:
         print("File not found")
-        return False
+        return ""
     pass
 
 
@@ -27,10 +27,10 @@ def ReadNumber(FileName):
         return n
     except FileNotFoundError:
         print("File not found")
-        return False
+        return -1
     except ValueError:
         print("Not a number")
-        return False
+        return -1
     pass
 
 
